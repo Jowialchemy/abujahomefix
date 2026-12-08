@@ -2,426 +2,550 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Book trusted home repair and maintenance professionals in Abuja, Nigeria. Plumbing, electrical repairs, AC services, cleaning and more.">
-
-    <meta name="theme-color" content="#12345b">
-
-    <title>AbujaHomeFix | Trusted Home Services in Abuja</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AbujaHomeFix connects Abuja residents with trusted home-service professionals and everyday errand helpers.">
+  <meta name="theme-color" content="#173b63">
+  <title>AbujaHomeFix | Home Services & Everyday Help</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<!-- HEADER -->
 <header class="header">
-    <div class="container nav-container">
+  <div class="container nav-container">
+    <a href="#home" class="brand">
+      <img src="images/abujahomefix-logo.png" alt="AbujaHomeFix Logo">
+    </a>
 
-        <a href="index.html" class="brand-logo">
-            <img
-                src="images/abujahomefix-logo.png"
-                alt="AbujaHomeFix Logo">
-        </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
 
-        <nav class="navigation">
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#about">About Us</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-        <a href="#booking" class="nav-button">
-            Book a Service
-        </a>
-
-    </div>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#professional">Home Services</a>
+      <a href="#errand">Call an Errand</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#booking" class="nav-button">Book a Service</a>
+    </nav>
+  </div>
 </header>
 
+<main>
 
 <!-- HERO SECTION -->
 <section class="hero" id="home">
+  <div class="container hero-content">
+    <div class="hero-text">
+      <span class="eyebrow">YOUR TRUSTED HOME SERVICE PLATFORM IN ABUJA</span>
+      <h1>Your Home. Our Responsibility.</h1>
+      <p>
+        From professional home repairs to everyday household assistance,
+        AbujaHomeFix connects you with reliable people who make life easier.
+      </p>
 
-    <div class="container hero-content">
+      <div class="hero-buttons">
+        <a href="#professional" class="btn btn-primary">Explore Home Services</a>
+        <a href="#errand" class="btn btn-outline">Call an Errand</a>
+      </div>
 
-        <div class="hero-text">
-
-            <span class="hero-tag">
-                YOUR TRUSTED HOME SERVICE PARTNER
-            </span>
-
-            <h1>
-                Reliable Home Repairs.
-                <span>Trusted Professionals.</span>
-                Right Here in Abuja.
-            </h1>
-
-            <p>
-                From plumbing and electrical repairs to cleaning
-                and air conditioning, connect with reliable
-                professionals who can get the job done.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#booking" class="primary-button">
-                    Book a Service
-                </a>
-
-                <a href="#services" class="secondary-button">
-                    Explore Services
-                </a>
-
-            </div>
-
-            <div class="trust-note">
-                ✓ Convenient Booking
-                ✓ Trusted Professionals
-                ✓ Customer Support
-            </div>
-
-        </div>
-
-        <div class="hero-image">
-
-            <img
-                src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=85"
-                alt="Professional home maintenance service">
-
-        </div>
-
+      <div class="hero-note">
+        <span>✓ Convenient bookings</span>
+        <span>✓ Verified providers</span>
+        <span>✓ Customer support</span>
+      </div>
     </div>
 
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000"
+        alt="Beautiful modern home"
+      >
+    </div>
+  </div>
 </section>
 
-
-<!-- SERVICES SECTION -->
-<section class="services section-padding" id="services">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span>WHAT WE OFFER</span>
-
-            <h2>Our Home Services</h2>
-
-            <p>
-                Whatever your home needs, AbujaHomeFix helps
-                you find the right professional.
-            </p>
-
-        </div>
-
-        <div class="service-grid">
-
-            <div class="service-card">
-                <div class="service-icon">🔧</div>
-                <h3>Plumbing</h3>
-                <p>Leaking pipes, blocked drains and water repairs.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">⚡</div>
-                <h3>Electrical Repairs</h3>
-                <p>Electrical faults, wiring and installations.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">❄️</div>
-                <h3>AC Services</h3>
-                <p>Air conditioner repairs and servicing.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🔌</div>
-                <h3>Generator Repairs</h3>
-                <p>Generator servicing and maintenance.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🧺</div>
-                <h3>Appliance Repairs</h3>
-                <p>Washing machines and household appliances.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🧹</div>
-                <h3>House Cleaning</h3>
-                <p>Professional home and office cleaning.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">🎨</div>
-                <h3>Painting</h3>
-                <p>Interior and exterior painting services.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">☀️</div>
-                <h3>Solar & Inverter</h3>
-                <p>Solar installations and inverter maintenance.</p>
-            </div>
-
-        </div>
-
+<!-- SERVICE DIVISIONS -->
+<section class="section divisions">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">ONE PLATFORM, TWO SOLUTIONS</span>
+      <h2>How Can We Help You Today?</h2>
+      <p>Choose the kind of assistance you need.</p>
     </div>
 
-</section>
+    <div class="division-grid">
 
-
-<!-- ABOUT SECTION -->
-<section class="about section-padding" id="about">
-
-    <div class="container about-content">
-
-        <div>
-
-            <span class="section-label">
-                WHY ABUJAHOMEFIX?
-            </span>
-
-            <h2>
-                Making Home Maintenance Easier and Safer.
-            </h2>
-
-            <p>
-                Finding a reliable technician should not be stressful.
-                AbujaHomeFix helps connect you with service professionals
-                while providing booking support and assistance.
-            </p>
-
-        </div>
-
-        <div class="benefits">
-
-            <div>✓ Carefully selected professionals</div>
-
-            <div>✓ Convenient booking process</div>
-
-            <div>✓ Customer support and assistance</div>
-
-            <div>✓ Multiple home services in one place</div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- CUSTOMER BOOKING SECTION -->
-<section class="booking-section" id="booking">
-
-    <div class="container booking-content">
-
-        <h2>Book a Home Service</h2>
-
+      <article class="division-card professional-card">
+        <div class="division-icon">🔧</div>
+        <span class="division-label">DIVISION ONE</span>
+        <h3>Professional Home Services</h3>
         <p>
-            Tell us what you need. AbujaHomeFix will help
-            connect you with the right professional.
+          Need a skilled professional to repair, install, maintain or improve
+          something in your home? We've got you covered.
         </p>
+        <ul>
+          <li>Plumbing and electrical repairs</li>
+          <li>Air conditioning services</li>
+          <li>Generator and appliance repairs</li>
+          <li>Painting and solar solutions</li>
+          <li>Professional cleaning</li>
+        </ul>
+        <a href="#professional" class="btn btn-primary">Explore Services</a>
+      </article>
 
-        <form id="bookingForm" class="booking-form">
+      <article class="division-card errand-card">
+        <div class="division-icon">🤝</div>
+        <span class="division-label">DIVISION TWO</span>
+        <h3>CALL AN ERRAND</h3>
+        <p class="errand-tagline">Everyday Help, Just a Call Away.</p>
+        <p>
+          Sometimes you don't need a technician. You just need an extra
+          helping hand for the little things that matter every day.
+        </p>
+        <ul>
+          <li>Market and grocery shopping</li>
+          <li>Fetching and carrying water</li>
+          <li>Washing plates and cleaning</li>
+          <li>Laundry and household assistance</li>
+          <li>Grass cutting and compound cleaning</li>
+        </ul>
+        <a href="#errand" class="btn btn-green">Explore Everyday Help</a>
+      </article>
 
-            <div class="form-group">
+    </div>
+  </div>
+</section>
 
-                <label for="customerName">
-                    Full Name *
-                </label>
+<!-- PROFESSIONAL SERVICES -->
+<section class="section professional-section" id="professional">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">SKILLED HOME PROFESSIONALS</span>
+      <h2>Professional Home Services</h2>
+      <p>Get help with repairs, installations and home maintenance.</p>
+    </div>
 
-                <input
-                    type="text"
-                    id="customerName"
-                    name="customerName"
-                    placeholder="Enter your full name"
-                    autocomplete="name"
-                    required>
+    <div class="service-grid">
 
-            </div>
+      <article class="service-card">
+        <div class="service-icon">🚰</div>
+        <h3>Plumbing</h3>
+        <p>Leaking pipes, blocked drains, taps and plumbing installations.</p>
+        <button class="service-book" data-service="Plumbing">Book Service →</button>
+      </article>
 
+      <article class="service-card">
+        <div class="service-icon">💡</div>
+        <h3>Electrical Repairs</h3>
+        <p>Electrical faults, wiring, lighting and installations.</p>
+        <button class="service-book" data-service="Electrical Repairs">Book Service →</button>
+      </article>
 
-            <div class="form-group">
+      <article class="service-card">
+        <div class="service-icon">❄️</div>
+        <h3>AC Services</h3>
+        <p>Air conditioner repairs, servicing and installation.</p>
+        <button class="service-book" data-service="AC Services">Book Service →</button>
+      </article>
 
-                <label for="customerPhone">
-                    Phone Number *
-                </label>
+      <article class="service-card">
+        <div class="service-icon">⚙️</div>
+        <h3>Generator Repairs</h3>
+        <p>Generator servicing, troubleshooting and maintenance.</p>
+        <button class="service-book" data-service="Generator Repairs">Book Service →</button>
+      </article>
 
-                <input
-                    type="tel"
-                    id="customerPhone"
-                    name="customerPhone"
-                    placeholder="e.g. 08012345678"
-                    autocomplete="tel"
-                    required>
+      <article class="service-card">
+        <div class="service-icon">🧺</div>
+        <h3>Appliance Repairs</h3>
+        <p>Repairs for washing machines, refrigerators and other appliances.</p>
+        <button class="service-book" data-service="Appliance Repairs">Book Service →</button>
+      </article>
 
-            </div>
+      <article class="service-card">
+        <div class="service-icon">🎨</div>
+        <h3>Painting</h3>
+        <p>Interior and exterior painting and finishing.</p>
+        <button class="service-book" data-service="Painting">Book Service →</button>
+      </article>
 
+      <article class="service-card">
+        <div class="service-icon">☀️</div>
+        <h3>Solar & Inverter</h3>
+        <p>Solar installation, inverter solutions and maintenance.</p>
+        <button class="service-book" data-service="Solar & Inverter">Book Service →</button>
+      </article>
 
-            <div class="form-group">
+      <article class="service-card">
+        <div class="service-icon">🧹</div>
+        <h3>Professional Cleaning</h3>
+        <p>Professional home and deep-cleaning services.</p>
+        <button class="service-book" data-service="Professional Cleaning">Book Service →</button>
+      </article>
 
-                <label for="serviceType">
-                    Select a Service *
-                </label>
+    </div>
+  </div>
+</section>
 
-                <select
-                    id="serviceType"
-                    name="serviceType"
-                    required>
+<!-- CALL AN ERRAND -->
+<section class="section errand-section" id="errand">
+  <div class="container">
 
-                    <option value="">Choose a service</option>
-                    <option value="Plumbing">Plumbing</option>
-                    <option value="Electrical Repairs">Electrical Repairs</option>
-                    <option value="AC Services">AC Services</option>
-                    <option value="Generator Repairs">Generator Repairs</option>
-                    <option value="Appliance Repairs">Appliance Repairs</option>
-                    <option value="House Cleaning">House Cleaning</option>
-                    <option value="Painting">Painting</option>
-                    <option value="Solar and Inverter">Solar & Inverter</option>
-                    <option value="Other">Other</option>
+    <div class="section-heading">
+      <span class="eyebrow green-eyebrow">EVERYDAY HOUSEHOLD ASSISTANCE</span>
+      <h2>CALL AN ERRAND</h2>
+      <h3 class="errand-subtitle">Everyday Help, Just a Call Away.</h3>
+      <p>
+        Life gets busy. Let someone help you handle those everyday tasks
+        around your home and neighbourhood.
+      </p>
+    </div>
 
-                </select>
+    <div class="errand-banner">
+      <div>
+        <h3>Need an extra pair of hands?</h3>
+        <p>
+          From market shopping to fetching water, washing plates,
+          laundry and compound maintenance, everyday help is just a booking away.
+        </p>
+        <a href="#booking" class="btn btn-green">Book an Errand</a>
+      </div>
+      <div class="errand-banner-icon">🛍️</div>
+    </div>
 
-            </div>
+    <div class="section-heading small-heading">
+      <h2>What Do You Need Help With?</h2>
+      <p>Select a task to start your booking.</p>
+    </div>
 
+    <div class="errand-grid">
 
-            <div class="form-group">
+      <article class="errand-service">
+        <div class="service-icon">🛒</div>
+        <h3>Market & Shopping</h3>
+        <p>Foodstuff, groceries, provisions and household essentials.</p>
+        <button class="errand-book" data-service="Market & Shopping">Select Task →</button>
+      </article>
 
-                <label for="customerAddress">
-                    Abuja Address / Neighbourhood *
-                </label>
+      <article class="errand-service">
+        <div class="service-icon">💧</div>
+        <h3>Fetching Water</h3>
+        <p>Fetching water, filling containers and carrying water around the home.</p>
+        <button class="errand-book" data-service="Fetching Water">Select Task →</button>
+      </article>
 
-                <input
-                    type="text"
-                    id="customerAddress"
-                    name="customerAddress"
-                    placeholder="e.g. Wuse 2, Abuja"
-                    autocomplete="street-address"
-                    required>
+      <article class="errand-service">
+        <div class="service-icon">🍽️</div>
+        <h3>Washing Plates</h3>
+        <p>Washing dishes, cooking utensils and kitchen tidying.</p>
+        <button class="errand-book" data-service="Washing Plates">Select Task →</button>
+      </article>
 
-            </div>
+      <article class="errand-service">
+        <div class="service-icon">🧹</div>
+        <h3>Home Cleaning</h3>
+        <p>Sweeping, mopping, dusting and general household cleaning.</p>
+        <button class="errand-book" data-service="Home Cleaning">Select Task →</button>
+      </article>
 
+      <article class="errand-service">
+        <div class="service-icon">👕</div>
+        <h3>Laundry Assistance</h3>
+        <p>Washing, drying, folding and arranging clothes.</p>
+        <button class="errand-book" data-service="Laundry Assistance">Select Task →</button>
+      </article>
 
-            <div class="form-group">
+      <article class="errand-service">
+        <div class="service-icon">🌱</div>
+        <h3>Grass Cutting</h3>
+        <p>Grass cutting, clearing leaves and outdoor tidying.</p>
+        <button class="errand-book" data-service="Grass Cutting">Select Task →</button>
+      </article>
 
-                <label for="serviceDate">
-                    Preferred Service Date *
-                </label>
+      <article class="errand-service">
+        <div class="service-icon">🏡</div>
+        <h3>Compound Sweeping</h3>
+        <p>Sweeping the compound and cleaning outdoor spaces.</p>
+        <button class="errand-book" data-service="Compound Sweeping">Select Task →</button>
+      </article>
 
-                <input
-                    type="date"
-                    id="serviceDate"
-                    name="serviceDate"
-                    required>
+      <article class="errand-service">
+        <div class="service-icon">🗑️</div>
+        <h3>Waste Disposal</h3>
+        <p>Household waste collection and approved disposal errands.</p>
+        <button class="errand-book" data-service="Waste Disposal">Select Task →</button>
+      </article>
 
-            </div>
+      <article class="errand-service">
+        <div class="service-icon">📦</div>
+        <h3>Pick Up & Delivery</h3>
+        <p>Picking up packages, delivering items and carrying shopping.</p>
+        <button class="errand-book" data-service="Pick Up & Delivery">Select Task →</button>
+      </article>
 
-
-            <div class="form-group">
-
-                <label for="problemDescription">
-                    Describe the Problem *
-                </label>
-
-                <textarea
-                    id="problemDescription"
-                    name="problemDescription"
-                    placeholder="Tell us what needs to be repaired or done..."
-                    required></textarea>
-
-            </div>
-
-
-            <button type="submit">
-                Submit Booking on WhatsApp
-            </button>
-
-            <p style="color:#687789; font-size:13px; margin-top:15px;">
-                Your booking details will be prepared in WhatsApp.
-                You must send the message to complete your request.
-            </p>
-
-        </form>
+      <article class="errand-service">
+        <div class="service-icon">✨</div>
+        <h3>Other Small Errands</h3>
+        <p>Tell us what you need. We'll review your request.</p>
+        <button class="errand-book" data-service="Other Small Errands">Select Task →</button>
+      </article>
 
     </div>
 
-</section>
+    <div class="errand-options">
+      <div class="option-card">
+        <span class="option-icon">⚡</span>
+        <h3>Quick Errand</h3>
+        <p>Need someone for one specific task? Make a quick request.</p>
+        <button class="btn btn-green choose-booking" data-type="Quick Errand">Book a Quick Errand</button>
+      </div>
 
-
-<!-- CONTACT SECTION -->
-<section class="contact section-padding" id="contact">
-
-    <div class="container">
-
-        <div class="section-heading">
-
-            <span>WE ARE HERE TO HELP</span>
-
-            <h2>Contact AbujaHomeFix</h2>
-
-            <p>
-                Have questions? Get in touch with our support team.
-            </p>
-
-        </div>
-
-        <a
-            href="mailto:abujahomefix@gmail.com"
-            class="contact-link">
-
-            Email: abujahomefix@gmail.com
-
-        </a>
-
-        <p>
-            WhatsApp: +234 814 337 6759
-        </p>
-
-        <p>
-            Serving customers in Abuja, Nigeria.
-        </p>
-
+      <div class="option-card">
+        <span class="option-icon">🕒</span>
+        <h3>Hourly Assistance</h3>
+        <p>Need help with multiple household tasks? Book assistance by the hour.</p>
+        <button class="btn btn-primary choose-booking" data-type="Hourly Assistance">Book Hourly Assistance</button>
+      </div>
     </div>
 
+  </div>
 </section>
 
+<!-- HOW IT WORKS -->
+<section class="section how-section" id="how-it-works">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">SIMPLE AND CONVENIENT</span>
+      <h2>How AbujaHomeFix Works</h2>
+      <p>Getting help for your home should be easy.</p>
+    </div>
 
-<!-- FOOTER -->
+    <div class="steps-grid">
+      <article class="step-card">
+        <span class="step-number">01</span>
+        <h3>Choose a Service</h3>
+        <p>Select professional home services or CALL AN ERRAND.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">02</span>
+        <h3>Make a Booking</h3>
+        <p>Tell us what you need and provide your location.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">03</span>
+        <h3>Get Matched</h3>
+        <p>We coordinate an appropriate service provider.</p>
+      </article>
+      <article class="step-card">
+        <span class="step-number">04</span>
+        <h3>Get Help</h3>
+        <p>Receive your service and share your feedback.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROVIDER SECTION -->
+<section class="provider-section section" id="provider">
+  <div class="container provider-content">
+    <div>
+      <span class="eyebrow">JOIN OUR NETWORK</span>
+      <h2>Are You a Skilled Professional or a Reliable Helper?</h2>
+      <p>
+        Join AbujaHomeFix and connect with customers looking for
+        trustworthy home-service professionals and everyday errand assistance.
+      </p>
+      <ul>
+        <li>Male and female applicants welcome.</li>
+        <li>Identity and profile verification.</li>
+        <li>Opportunities to receive customer bookings.</li>
+        <li>Clear service expectations and agreed pricing.</li>
+      </ul>
+      <a href="mailto:abujahomefix@gmail.com?subject=AbujaHomeFix%20Provider%20Registration" class="btn btn-primary">Apply to Join</a>
+    </div>
+    <div class="provider-illustration">🤝</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">ABOUT US</span>
+      <h2>Making Everyday Life Easier in Abuja</h2>
+    </div>
+    <p class="about-text">
+      AbujaHomeFix is a home-service and everyday assistance platform
+      designed to connect customers with reliable professionals and
+      household helpers. Whether you need a technical repair or someone
+      to handle an everyday task, our goal is to make getting help
+      convenient, transparent and dependable.
+    </p>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="section booking-section" id="booking">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">GET STARTED</span>
+      <h2>Book a Service</h2>
+      <p>Tell us what you need. Our team will review your request.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+      <div class="form-group">
+        <label for="serviceDivision">Choose Service Division *</label>
+        <select id="serviceDivision" name="serviceDivision" required>
+          <option value="">Select a division</option>
+          <option value="Professional Home Services">Professional Home Services</option>
+          <option value="CALL AN ERRAND">CALL AN ERRAND</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="serviceCategory">Choose Service *</label>
+        <select id="serviceCategory" name="serviceCategory" required>
+          <option value="">Select your service</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="bookingTypeGroup" hidden>
+        <label for="bookingType">Booking Type *</label>
+        <select id="bookingType" name="bookingType">
+          <option value="">Choose booking type</option>
+          <option value="Quick Errand">Quick Errand</option>
+          <option value="Hourly Assistance">Hourly Assistance</option>
+        </select>
+      </div>
+
+      <div class="form-group" id="hoursGroup" hidden>
+        <label for="hours">Number of Hours</label>
+        <select id="hours" name="hours">
+          <option value="1">1 hour</option>
+          <option value="2">2 hours</option>
+          <option value="3">3 hours</option>
+          <option value="4">4 hours</option>
+          <option value="5">5 hours</option>
+          <option value="6">6 hours</option>
+          <option value="8">8 hours</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="customerName">Full Name *</label>
+        <input type="text" id="customerName" name="customerName" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="customerPhone">Phone Number *</label>
+        <input type="tel" id="customerPhone" name="customerPhone" placeholder="e.g. 08012345678" required>
+      </div>
+
+      <div class="form-group">
+        <label for="customerAddress">Service Address in Abuja *</label>
+        <input type="text" id="customerAddress" name="customerAddress" placeholder="Enter your area, street and house address" required>
+      </div>
+
+      <div class="form-group">
+        <label for="serviceDate">Preferred Date *</label>
+        <input type="date" id="serviceDate" name="serviceDate" required>
+      </div>
+
+      <div class="form-group">
+        <label for="serviceTime">Preferred Time *</label>
+        <input type="time" id="serviceTime" name="serviceTime" required>
+      </div>
+
+      <div class="form-group full-width" id="shoppingBudgetGroup" hidden>
+        <label for="shoppingBudget">Shopping Budget (₦)</label>
+        <input type="number" id="shoppingBudget" name="shoppingBudget" min="0" placeholder="Enter your shopping budget">
+        <small>For shopping tasks, your budget and receipts will be agreed upon before purchases.</small>
+      </div>
+
+      <div class="form-group full-width">
+        <label for="taskDescription">Describe What You Need *</label>
+        <textarea id="taskDescription" name="taskDescription" rows="5" placeholder="Explain the task, number of items, quantity or any special instructions..." required></textarea>
+      </div>
+
+      <div class="form-group full-width">
+        <label class="consent-label">
+          <input type="checkbox" id="consent" required>
+          I confirm that the information provided is correct and agree to be contacted about this booking.
+        </label>
+      </div>
+
+      <div class="form-group full-width">
+        <button type="submit" class="btn btn-primary submit-button">Prepare My Booking Request</button>
+        <p class="form-note">
+          This will prepare an email request to AbujaHomeFix.
+          Your booking is not confirmed until our team contacts you.
+        </p>
+      </div>
+
+      <p id="formMessage" class="form-message full-width" role="status"></p>
+
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <span class="eyebrow">WE ARE HERE TO HELP</span>
+      <h2>Contact AbujaHomeFix</h2>
+      <p>Have a question, complaint or special request? Reach our team.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span>✉️</span>
+        <h3>Email</h3>
+        <a href="mailto:abujahomefix@gmail.com">abujahomefix@gmail.com</a>
+      </div>
+
+      <div class="contact-card">
+        <span>📍</span>
+        <h3>Service Location</h3>
+        <p>Abuja, FCT, Nigeria</p>
+      </div>
+
+      <div class="contact-card">
+        <span>🏠</span>
+        <h3>Our Mission</h3>
+        <p>Making home services and everyday assistance easier to access.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
 <footer class="footer">
-
-    <div class="container">
-
-        <a href="index.html" class="brand-logo footer-brand-logo">
-
-            <img
-                src="images/abujahomefix-logo.png"
-                alt="AbujaHomeFix Logo">
-
-        </a>
-
-        <p>
-            Your trusted partner for home repairs
-            and maintenance in Abuja.
-        </p>
-
-        <p>
-            <a href="mailto:abujahomefix@gmail.com">
-                abujahomefix@gmail.com
-            </a>
-        </p>
-
-        <p class="copyright">
-            &copy; 2026 AbujaHomeFix. All rights reserved.
-        </p>
-
+  <div class="container footer-content">
+    <div>
+      <h3>AbujaHomeFix</h3>
+      <p>Your Home. Our Responsibility.</p>
     </div>
-
+    <div class="footer-links">
+      <a href="#professional">Home Services</a>
+      <a href="#errand">CALL AN ERRAND</a>
+      <a href="#booking">Book a Service</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="copyright">© <span id="currentYear"></span> AbujaHomeFix. All rights reserved.</p>
+  </div>
 </footer>
 
-
 <script src="script.js"></script>
-
 </body>
 </html>
